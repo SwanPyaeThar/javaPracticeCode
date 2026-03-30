@@ -57,7 +57,7 @@ public class Example2 {
         return sc.nextInt();
     }
 
-    private static int getNum(){
+    public static int getNum(){
         System.out.println("Enter a number");
         return sc.nextInt();
     }

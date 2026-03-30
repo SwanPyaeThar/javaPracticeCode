@@ -6,19 +6,25 @@ public class Example1 {
         while (n%div !=0 ){
             div++;
         }
-        if(div == n){
-            return true;
-        }else{
-            return false;
+            return n==div;
+
+    }
+    public static int calcPower(int base,int power){
+        int ans = 1;
+        for (int i = 1; i <= power; i++){
+            ans *= base;
         }
+        return ans;
     }
 
     public static void main(String[] args) {
-        boolean ans=isPrime(5);
-        if (ans==true){
+        int ans=Example2.getNum();
+        if (isPrime(ans)){
             System.out.println("Prime Number");
         }else {
             System.out.println("Not Prime Number");
         }
+        int calcPower = Example1.calcPower(2,5);
+        System.out.println(calcPower);
     }
 }
