@@ -1,1 +1,1 @@
-Java လေ့လာရင်းPracticeအနေဖြင့်ရေး ဖြစ်သော sample program လေးတွေဖြစ်ပါတယ်။
+This is my practice java codes from java learning journey.
